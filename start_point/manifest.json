@@ -1,14 +1,14 @@
 {
-  "display_name": "Python 3.15.2, assert",
+  "display_name": "Python 3.15.3, assert",
   "language": [
     "Python",
-    "3.15.2"
+    "3.15.3"
   ],
   "test_framework": [
     "assert",
     ""
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/python_assert:a8173f8@sha256:5db01f6cb27c699bc376dd318accc4a176cb8bd4f8c98bd8017d17822757d6de",
+  "image_name": "ghcr.io/cyber-dojo-languages/python_assert:64174b5@sha256:b9eb747f4826ce281440c0f4e4bc7c7b18e99948ea97bc13b8976801d142c105",
   "visible_filenames": [
     "test_hiker.py",
     "hiker.py",
